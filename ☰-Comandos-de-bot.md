@@ -79,9 +79,7 @@
 | /slot *<apuesta>*                | Juego de tragamonedas.                                        | Activo      |
 | /ttt *<txt>*                      | Juego de tres en raya contra el bot.                                          | Activo      |
 | /delttt                           | Cancela el juego de tres en raya contra el bot.                                | Activo      |
-|
-
- /acertijo                         | Envía un enigma.                                                     | Activo      |
+|/acertijo                         | Envía un enigma.                                                     | Activo      |
 | /simi *<txt>*                     | Pregunta al bot y responde con un mensaje similar.          | Activo      |
 | /top *<txt>*                      | Muestra los mejores resultados para una categoría determinada.        | Activo      |
 | /topgays                          | Muestra los mejores resultados para la categoría "gays".               | Activo      |
