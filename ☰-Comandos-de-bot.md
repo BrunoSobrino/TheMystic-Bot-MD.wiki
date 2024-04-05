@@ -1,4 +1,14 @@
-## ↳ Menús
+_Este bot oferece uma ampla variedade de comandos para atender às suas necessidades. Desde a criação de adesivos personalizados até a gestão de grupos e usuários, você encontrará uma gama de opções úteis para melhorar sua experiência no **Whatsapp**._
+
+Aqui estão alguns dos principais conjuntos de comandos disponíveis:
+
+- **Comandos de Adesivos**: Converta imagens ou vídeos em adesivos, crie emojis personalizados e aplique filtros criativos.
+
+- **Comandos de Proprietário e Moderadores:** Gerencie seu bot e os grupos em que está presente, configure permissões e realize ações administrativas.
+
+---
+
+# ↳ Menús
 
 | Comando       | Descripción                                 | Estado     |
 |---------------|-------------------------------------------|------------|
@@ -292,9 +302,7 @@
 | /bass                                    | Aplica un efecto de aumento de graves al audio.          | Activo      |
 | /blown                                   | Aplica un efecto de distorsión al audio.                  | Activo      |
 | /deep                                    | Aplica un efecto de profundidad al audio.               | Activo      |
-| /earrape                                 | Aplica un efecto de earrape
-
- al audio.                    | Activo      |
+| /earrape                                 | Aplica un efecto de earrape al audio.                    | Activo      |
 | /fast                                    | Acelera la reproducción del audio.                        | Activo      |
 | /fat                                     | Aplica un efecto de engrosamiento al audio.              | Activo      |
 | /nightcore                               | Aplica un efecto de nightcore al audio.                  | Activo      |
