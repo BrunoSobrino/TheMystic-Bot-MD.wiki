@@ -421,9 +421,9 @@ Aqui estão alguns dos principais conjuntos de comandos disponíveis:
 | /start                       | Inicia el bot.                                      | Activo      |
 | /next                        | Pasa a la siguiente etapa.                        | Activo      |
 | /leave                       | Abandona el grupo.                                     | Activo      |
-| />                           | Ejecuta una función específica.                     | Activo      |
-| /=>                          | Ejecuta una función específica.                     | Activo      |
-| /$                           | Ejecuta una función específica.                     | Activo      |
+| >                           | Ejecuta una función específica.                     | Activo      |
+| =>                          | Ejecuta una función específica.                     | Activo      |
+| $                           | Ejecuta una función específica.                     | Activo      |
 | /dsowner                     | Muestra el dueño del bot.                              | Activo      |
 | /setprefix                   | Define un nuevo prefijo para los comandos.           | Activo      |
 | /resetprefix                 | Restaura el prefijo predeterminado de los comandos.            | Activo      |
