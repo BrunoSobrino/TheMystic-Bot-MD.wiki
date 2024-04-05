@@ -142,9 +142,7 @@
 | /facebook *<url>*                         | Descarga un vídeo de Facebook.                      | Activo      |
 | /instagram *<url>*                        | Descarga un vídeo de Instagram.                     | Activo      |
 | /igstory *<usr>*                          | Descarga la historia de Instagram de un usuario.     | Activo      |
-| /tiktok *<url>*
-
-                           | Descarga un vídeo de TikTok.                        | Activo      |
+| /tiktok *<url>*                           | Descarga un vídeo de TikTok.                        | Activo      |
 | /tiktokimg *<url>*                        | Descarga una imagen de un vídeo de TikTok.          | Activo      |
 | /pptiktok *<usr>*                         | Descarga una presentación de diapositivas de un vídeo de TikTok. | Activo      |
 | /mediafire *<url>*                        | Descarga un archivo de MediaFire.                   | Activo      |
