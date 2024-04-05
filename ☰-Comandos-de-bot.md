@@ -1,10 +1,10 @@
-_Este bot oferece uma ampla variedade de comandos para atender às suas necessidades. Desde a criação de adesivos personalizados até a gestão de grupos e usuários, você encontrará uma gama de opções úteis para melhorar sua experiência no **Whatsapp**._
+_Este bot ofrece una amplia variedad de comandos para adaptarse a tus necesidades. Desde crear stickers personalizados hasta administrar grupos y usuarios, encontrarás una variedad de opciones útiles para mejorar tu experiencia en **Whatsapp**._
 
-Aqui estão alguns dos principais conjuntos de comandos disponíveis:
+Éstos son algunos de los principales conjuntos de comandos disponibles:
 
-- **Comandos de Adesivos**: Converta imagens ou vídeos em adesivos, crie emojis personalizados e aplique filtros criativos.
+- **Comandos de pegatinas**: convierte imágenes o vídeos en pegatinas, crea emojis personalizados y aplica filtros creativos.
 
-- **Comandos de Proprietário e Moderadores:** Gerencie seu bot e os grupos em que está presente, configure permissões e realize ações administrativas.
+- **Comandos de propietario y moderador:** Administre su bot y los grupos en los que está presente, configure permisos y realice acciones administrativas.
 
 ---
 
