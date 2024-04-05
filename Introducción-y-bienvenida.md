@@ -1,4 +1,4 @@
-# Introducción y bienvenida
+# Bienvenidos Todos
 
 ¡Bienvenido al wiki oficial del proyecto TheMystic-Bot-MD! Aquí encontrarás documentación detallada, guías de uso y otra información útil sobre el proyecto.
 
