@@ -455,9 +455,7 @@ Aqui estão alguns dos principais conjuntos de comandos disponíveis:
 | /disable *modejadibot*       | Desactiva el modo JadiBot.                           | Activo      |
 | /enable *audios_bot*         | Activa el modo de envío de audios.                   | Activo      |
 | /disable *audios_bot*        | Desactiva el modo de envío de audios.                | Activo      |
-| /enable *antispam*           | Activa el modo anti
-
--spam.                            | Activo      |
+| /enable *antispam*           | Activa el modo anti-spam.                            | Activo      |
 | /disable *antispam*          | Desactiva el modo anti-spam.                         | Activo      |
 | /msg                         | Envía un mensaje a todos los usuarios.         | Activo      |
 | /banchat                     | Prohíbe un grupo.                                     | Activo      |
