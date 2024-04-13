@@ -1,3 +1,5 @@
+<body>
+
 _Este bot ofrece una amplia variedad de comandos para adaptarse a tus necesidades. Desde crear stickers personalizados hasta administrar grupos y usuarios, encontrarás una variedad de opciones útiles para mejorar tu experiencia en **Whatsapp**._
 
 Éstos son algunos de los principales conjuntos de comandos disponibles:
@@ -488,3 +490,5 @@ _Este bot ofrece una amplia variedad de comandos para adaptarse a tus necesidade
 | /delcmd                      | Elimina un comando personalizado.                   | Activo      |
 | /saveimage                   | Guarda la imagen en la base de datos del bot.           | Activo      |
 | /viewimage                   | Visualiza la imagen guardada en la base de datos del bot. | Activo      |
+
+[Voltar ao Topo ↑](#)
