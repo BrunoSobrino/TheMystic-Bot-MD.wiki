@@ -3,6 +3,7 @@
 ¡Bienvenido al wiki oficial del proyecto TheMystic-Bot-MD! Aquí encontrarás documentación detallada, guías de uso y otra información útil sobre el proyecto.
 
 <br>
+
 ## Sobre el Proyecto
 TheMystic-Bot-MD es un bot desarrollado para WhatsApp, diseñado para proporcionar una variedad de funciones útiles y divertidas para los usuarios. Admite varios idiomas, incluido el portugués brasileño, y ofrece una experiencia de usuario mejorada para aquellos que desean interactuar en su idioma preferido.
 
