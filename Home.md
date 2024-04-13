@@ -26,7 +26,7 @@ Si deseas contribuir al proyecto TheMystic-Bot-MD, aquí tienes algunas formas d
 ## Documentación (Usuarios)
 > Aquí encontrarás guías de uso y documentación detallada sobre cómo utilizar las funciones del bot.
 
- - [Conozca los comandos](https://github.com/BrunoSobrino/TheMystic-Bot-MD/wiki/%E2%98%B0-Comandos-de-bot#-grupos)
+ - [Conozca los comandos](https://github.com/BrunoSobrino/TheMystic-Bot-MD/wiki/%E2%98%B0-Comandos-do-bot)
 
 
 
